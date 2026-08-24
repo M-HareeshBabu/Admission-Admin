@@ -1,0 +1,6 @@
+{
+  "name": "Admission Admin Portal",
+  "description": "Comprehensive university admission management portal for tracking applications, fee configurations, programmes, content, and schedules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
